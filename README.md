@@ -5,7 +5,7 @@
 [![DAMP Core](https://img.shields.io/badge/Project-DAMP_Core-green)](https://github.com/MosesTheRedSea/damp-core)
 
 
-> Developed at the Institute of Science Tokyo, Japan
+> Developed at the Georgia Institute of Technology, Atlanta
 
 DAMP-Active-Search (Disentangled Acoustic Multi-task Perception) is a robotics framework for active acoustic exploration and localization of occluded objects in indoor environments. It combines acoustic perception, belief map estimation, and information-driven navigation to enable a mobile robot to actively search for hidden targets using sound-based sensing.
 
